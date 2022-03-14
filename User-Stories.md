@@ -34,12 +34,12 @@
 
 
 # Spots
-### Create, edit, delete cheatsheet
+### Create, edit, delete spot
 As a logged in user I will be able to create spots on the main page.
 * I will then be able to edit or delete my own spot.
 * I will be able to see others spots, but cannot edit or delete theirs.
 
-* Guest users have access to View functions for cheatsheets
+* Guest users have access to View functions for spots
      * guest cannot edit/delete any spots
 <br />
 
