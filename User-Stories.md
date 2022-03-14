@@ -2,7 +2,7 @@
 
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the /signup page:
+  * When I'm on the `/signup` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
@@ -13,7 +13,7 @@
 
 ### Login
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the /login page:
+  * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
@@ -49,23 +49,17 @@ As a logged in user I will be able to create a booking on the main page.
 * I will be able to see my bookings on `/mybookings` page
 * I will then be able to edit or delete my own booking.
 
-
 * Guest users will not have access to the booking feature.
   
 
-# Comments
-### Create, edit, delete comments
-As a logged in user I will be able to post comments on my own, and others cheatsheets
-* I will only be able to edit and delete my own comments, no one else's
+# reviews
+### Create, edit, delete reviews
+As a logged in user I will be able to post reviews for any spot when I am on the `/spots/:spotId` page:
+* I will only be able to edit and delete my own comments, no one else's.
+* I will be able to view all reviews of that spot.
 
-* Guest users can view cheatsheet comments, but will not be allowed to post their own
-<br />
+* Guest users can view spot reviews, but cannot post, edit or delete comments.
 
-# Media
-### Create, edit, delete media for cheatsheets
-As a logged in user I will be able to upload images, or videos to aid in showing specific steps on a cheatsheet, as well as a main image for the cheatsheet
-* Guest users have access to view these images
-<br />
 
 # Search 
-* Logged in and guest users have the ability to search for specific cheatsheets by keyword
+* Logged in and guest users have the ability to search for specific spots by keyword that filters by location.
