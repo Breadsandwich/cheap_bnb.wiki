@@ -20,6 +20,7 @@ Database Schema
 | id          | integer   | not null, pk           |
 | user_ id          | integer   | not null, foreign key (User)           |
 | spotName          | varchar | not null           |
+| description          | varchar | not null           |
 | address          | varchar | not null          |
 | city          | varchar | not null         |
 | state          | varchar | not null          |
