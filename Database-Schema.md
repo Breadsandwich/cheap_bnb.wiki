@@ -25,6 +25,7 @@ Database Schema
 | city          | varchar | not null         |
 | state          | varchar | not null          |
 | price          | decimal | not null           |
+| guest_limit          | integer | not null           |
 | createdAt          | timestamp| not null          |
 | updatedAt          | timestamp   | not null           |
 
