@@ -48,6 +48,7 @@ Database Schema
 | user_id          | integer   | not null, foreign key (user)           |
 | startDate          | varchar   | not null          |
 | endDate          | varchar   | not null          |
+| guests          | interger   | not null          |
 | createdAt          | timestamp| not null          |
 | updatedAt          | timestamp   | not null           |
 
