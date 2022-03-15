@@ -26,3 +26,6 @@
 
 ## 6. Search (stretch goal)
 * users can search for places locations and availability
+
+## 7. wishlist (stretch goal)
+* Logged in users can edit their wishlist by adding or removing spots.
