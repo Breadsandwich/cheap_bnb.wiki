@@ -45,7 +45,7 @@ As a logged in user I will be able to create spots on the main page.
 
 # bookings
 ### Create, edit, delete booking
-As a logged in user I will be able to create a booking on the main page.
+As a logged in user I will be able to create a booking on the `/spots/:spotId` page.
 * I will be able to see my bookings on `/mybookings` page
 * I will then be able to edit or delete my own booking.
 
