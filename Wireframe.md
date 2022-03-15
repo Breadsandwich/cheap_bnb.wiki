@@ -9,7 +9,7 @@ wireframe
 
 ## listing spot page 
 
-<img alt="alt-splash-page" src="https://github.com/Breadsandwich/quick-bnb_capstone/blob/main/images/listaspot.PNG">
+<img alt="alt-splash-page" src="https://github.com/Breadsandwich/quick-bnb_capstone/blob/main/images/listnewspot.PNG">
 
 ## individual spot page
 
