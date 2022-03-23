@@ -43,14 +43,6 @@ As a logged in user I will be able to create spots on the main page.
      * guest cannot edit/delete any spots
 <br />
 
-# bookings
-### Create, edit, delete booking
-As a logged in user I will be able to create a booking on the `/spots/:spotId` page.
-* I will be able to see my bookings on `/mybookings` page
-* I will then be able to edit or delete my own booking.
-
-* Guest users will not have access to the booking feature.
-  
 
 # reviews
 ### Create, edit, delete reviews
@@ -61,5 +53,14 @@ As a logged in user I will be able to post reviews for any spot when I am on the
 * Guest users can view spot reviews, but cannot post, edit or delete comments.
 
 
-# Search 
+# bookings (stretch)
+### Create, edit, delete booking
+As a logged in user I will be able to create a booking on the `/spots/:spotId` page.
+* I will be able to see my bookings on `/mybookings` page
+* I will then be able to edit or delete my own booking.
+
+* Guest users will not have access to the booking feature.
+  
+
+# Search (stretch)
 * Logged in and guest users have the ability to search for specific spots by keyword that filters by location.
