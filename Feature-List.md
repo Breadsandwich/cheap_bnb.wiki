@@ -12,20 +12,22 @@
 * Logged in users can edit spot details.
 * Logged in users can delete their own spot.
 
-## 4. bookings
-* Logged in users can create a booking to a spot.
-* Logged in users can view their own bookings.
-* Logged in users can edit their booking information.
-* Logged in users can delete/cancel a booking.
-
-## 5. reviews
+## 4. reviews
 * Logged in users can create a review for a spot.
 * Logged in users can view all reviews for a spot.
 * Logged in users can edit their own review for a spot.
 * Logged in users can delete their own reviews.
 
+## 5. bookings (stretch goal)
+* Logged in users can create a booking to a spot.
+* Logged in users can view their own bookings.
+* Logged in users can edit their booking information.
+* Logged in users can delete/cancel a booking.
+
+
+
 ## 6. Search (stretch goal)
 * users can search for places locations and availability
 
-## 7. wishlist (stretch goal)
+## 7. wishlist/travel list (stretch goal)
 * Logged in users can edit their wishlist by adding or removing spots.
