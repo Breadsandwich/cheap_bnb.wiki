@@ -32,6 +32,19 @@ Database Schema
 
 <br />
 
+# reviews
+| column name  | data type   | details            |
+|--------------|-------------|--------------------|
+| id           | integer     | not null, pk       |
+| spot_id          | integer   | not null, foreign key (spot)           |
+| user_id          | integer   | not null, foreign key (user)           |
+| review          | text   | not null           |
+| rating          | int   | not null           |
+| createdAt          | timestamp| not null          |
+| updatedAt          | timestamp   | not null           |
+
+<br />
+
 # images
 | column name | data type | details                |
 |-------------|-----------|------------------------|
@@ -56,14 +69,4 @@ Database Schema
 
 <br />
 
-# reviews
-| column name  | data type   | details            |
-|--------------|-------------|--------------------|
-| id           | integer     | not null, pk       |
-| spot_id          | integer   | not null, foreign key (spot)           |
-| user_id          | integer   | not null, foreign key (user)           |
-| review          | text   | not null           |
-| rating          | int   | not null           |
-| createdAt          | timestamp| not null          |
-| updatedAt          | timestamp   | not null           |
 
